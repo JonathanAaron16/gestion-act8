@@ -1,6 +1,6 @@
 # --- Aplicación ---
 fastapi==0.143.0
-uvicorn==0.54.0
+uvicorn==0.56.0
 
 # --- Tests ---
 httpx==0.28.1
