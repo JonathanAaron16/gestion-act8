@@ -68,7 +68,7 @@ jobs:
       #    En los PR vale "true"; en el push a main vale "false" (solo actualiza
       #    el dashboard, no hay nada que bloquear).
       - name: Análisis SonarCloud + Quality Gate
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
